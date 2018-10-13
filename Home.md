@@ -1,0 +1,1 @@
+Hello there, Welcome to Spolick! ![Spolick](https://static.wixstatic.com/media/f799ed_781ea45f094f4cc997f6bd9d162ecc4d~mv2.jpg/v1/fill/w_560,h_560,al_c,lg_1,q_80/f799ed_781ea45f094f4cc997f6bd9d162ecc4d~mv2.webp)
